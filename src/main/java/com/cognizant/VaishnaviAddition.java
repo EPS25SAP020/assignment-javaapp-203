@@ -1,8 +1,8 @@
-package com.cognizant.javaapp202.mathematics;
+package com.cognizant.javaapp203.mathematics;
 
-import com.cognizant.javaapp201.mathematics.Addition;
+import com.cognizant.javaapp203.mathematics.Addition;
 
-public class VaishnaviAddition {
+public class VaishnaviAddition implements Addition {
 
     @Override
 	public  int add(byte num1, byte num2){
@@ -10,7 +10,7 @@ public class VaishnaviAddition {
     }
 	
     @Override
-	public t int add(short num1, short num2){
+	public  int add(short num1, short num2){
          return num1 + num2;
     }
 	
